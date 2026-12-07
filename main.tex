@@ -1,14 +1,17 @@
-%-------------------------------------------------------------
+% -------------------------------------------------------------
 % ATS-friendly resume | DhineshKumar Thirupathi | React Native (iOS & Android) edition
 % Single column, standard section names, no icons/images/graphics.
-% Compile with pdfLaTeX (Overleaf default).
-%-------------------------------------------------------------
+% Compile with LuaLaTeX; use TeX-packaged Inter Type 1 fonts (no system font lookup).
+% -------------------------------------------------------------
 \documentclass[a4paper,10pt]{article}
 
 \usepackage[T1]{fontenc}
-\usepackage[utf8]{inputenc}
+\IfFileExists{inter.sty}{%
+  \usepackage[type1,sfdefault]{inter}%
+}{%
+  \usepackage{lmodern}%
+}
 \usepackage[a4paper,top=0.45in,bottom=0.45in,left=0.5in,right=0.5in]{geometry}
-\usepackage{lmodern}
 \usepackage[usenames,dvipsnames]{color}
 \usepackage{enumitem}
 \usepackage{titlesec}

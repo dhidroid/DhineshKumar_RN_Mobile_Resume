@@ -2,14 +2,14 @@
 
 ## Source of truth
 
-`main.tex` defines the document layout and includes the resume content from `sections/*.tex`. Edit the section files rather than maintaining a separate PDF by hand. The document is compiled with pdfLaTeX to keep text selectable and ATS-readable.
+`main.tex` defines the document layout and includes the resume content from `sections/*.tex`. Edit the section files rather than maintaining a separate PDF by hand. LuaLaTeX embeds the Inter font while keeping text selectable and ATS-readable.
 
 ## Build and publish flow
 
 ```mermaid
 flowchart LR
     A["main.tex + sections/*.tex"] --> B["GitHub Actions"]
-    B --> C["latexmk / pdfLaTeX"]
+    B --> C["latexmk / LuaLaTeX"]
     C --> D["One-page PDF validation"]
     D --> E["GitHub Pages site"]
     E --> F["Stable resume.pdf link"]
