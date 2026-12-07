@@ -19,8 +19,10 @@
 \usepackage{tabularx}
 
 % --- Make the PDF text selectable/parsable by ATS ---
-\input{glyphtounicode}
-\pdfgentounicode=1
+\ifdefined\pdfglyphtounicode
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+\fi
 
 \pagestyle{empty}
 \urlstyle{same}
