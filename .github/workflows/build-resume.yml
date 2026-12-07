@@ -4,6 +4,9 @@ on:
   push:
     branches:
       - main
+  pull_request:
+    branches:
+      - main
   schedule:
     - cron: "0 0 * * *"
   workflow_dispatch:
@@ -34,6 +37,7 @@ jobs:
             texlive-luatex \
             texlive-fonts-extra \
             texlive-fonts-recommended \
+            texlive-lang-greek \
             texlive-latex-extra \
             texlive-latex-recommended
 
@@ -56,6 +60,7 @@ jobs:
           path: site
 
   deploy:
+    if: github.ref == 'refs/heads/main'
     needs: build
     environment:
       name: github-pages
