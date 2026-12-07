@@ -5,6 +5,8 @@ RUN apt-get update \
         latexmk \
         lmodern \
         poppler-utils \
+        texlive-luatex \
+        texlive-fonts-extra \
         texlive-fonts-recommended \
         texlive-latex-extra \
         texlive-latex-recommended \
