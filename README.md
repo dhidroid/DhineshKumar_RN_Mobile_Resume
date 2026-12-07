@@ -58,8 +58,8 @@ See [docs/architecture.md](docs/architecture.md) for the source layout, build pi
 | iOS and Android development | Partly | "iOS and Android App Development", Notes app on iOS and Android, Xcode and Android Studio listed |
 | **Native** iOS / Android development | **Real gap** | Not claimed. You build cross-platform with React Native, and the resume says so |
 | Xcode and iOS SDK | Partly | Xcode and Android Studio listed (keep only if you build with them). iOS SDK is not claimed |
-| App Store / Google Play deployment | **Unknown, you must confirm** | Commented-out skills line and bullet; uncomment only if you really released apps |
-| Code reviews, testing, releases | **Unknown, you must confirm** | Commented-out bullet; the report could not verify it before |
+| App Store / Google Play deployment | Added | Store deployment is listed in experience and skills |
+| Code reviews, testing, releases | Added | Experience now names code quality and architecture reviews, quality scoring, Git hooks, testing, and store releases |
 | **Kotlin / Java, Swift / Objective-C** | **Real gap** | Not listed anywhere, on purpose (section 4) |
 
 ## 4. Why Kotlin, Swift and Java are not on the resume
