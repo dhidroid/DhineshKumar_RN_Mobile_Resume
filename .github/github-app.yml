@@ -1,0 +1,10 @@
+instructions: |
+  This repository contains a LaTeX resume. Edit resume content in sections/*.tex
+  and preserve truthful, ATS-friendly claims and the one-page layout. Build with
+  `make pdf` and validate with `make verify` from the provided Dev Container.
+  The scheduled GitHub Actions workflow publishes the latest PDF to GitHub Pages.
+scripts:
+  - name: Build resume PDF
+    command: make pdf
+  - name: Verify one-page PDF
+    command: make verify

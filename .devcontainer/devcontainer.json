@@ -1,0 +1,19 @@
+{
+  "name": "LaTeX Resume",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "James-Yu.latex-workshop"
+      ],
+      "settings": {
+        "latex-workshop.latex.recipe.default": "latexmk (latexmkrc)",
+        "latex-workshop.latex.outDir": "%DIR%/build"
+      }
+    }
+  },
+  "forwardPorts": [],
+  "postCreateCommand": "make verify"
+}

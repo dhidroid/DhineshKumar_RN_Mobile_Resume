@@ -1,0 +1,16 @@
+name: Resume build or publishing issue
+description: Report a problem with building or publishing the resume PDF.
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Include the workflow run link if this is a publishing issue.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true

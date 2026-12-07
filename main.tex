@@ -1,0 +1,68 @@
+%-------------------------------------------------------------
+% ATS-friendly resume | DhineshKumar Thirupathi | React Native (iOS & Android) edition
+% Single column, standard section names, no icons/images/graphics.
+% Compile with pdfLaTeX (Overleaf default).
+%-------------------------------------------------------------
+\documentclass[a4paper,10pt]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[a4paper,top=0.45in,bottom=0.45in,left=0.5in,right=0.5in]{geometry}
+\usepackage{lmodern}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+\usepackage{tabularx}
+
+% --- Make the PDF text selectable/parsable by ATS ---
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+\pagestyle{empty}
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% --- Section headings (plain uppercase text, ATS-safe) ---
+\titleformat{\section}{\raggedright\large\bfseries}{}{0em}{}[\color{black}\titlerule]
+\titlespacing{\section}{0pt}{7pt}{5pt}
+
+% --- Custom commands ---
+\newcommand{\resumeItem}[1]{\item\small{#1\vspace{-2pt}}}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{1pt}\item
+  \begin{tabular*}{\linewidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & \textbf{\small #2} \\
+    \textit{\small #3} & \textit{\small #4} \\
+  \end{tabular*}\vspace{-6pt}
+}
+
+\newcommand{\resumeProject}[2]{
+  \item\small{\textbf{#1} \,|\, #2}\vspace{-3pt}
+}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in,label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.2in,itemsep=1pt,topsep=2pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-4pt}}
+
+\begin{document}
+
+\input{sections/header}
+
+\input{sections/summary}
+
+\input{sections/skills}
+
+\input{sections/experience}
+
+\input{sections/projects}
+
+\input{sections/education}
+
+\input{sections/leadership}
+
+\end{document}
